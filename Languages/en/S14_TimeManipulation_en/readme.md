@@ -30,7 +30,7 @@ In Solidity, developers can get the current block timestamp through the global v
 
 ## Vulnerable Contract Example
 
-This example is modified from the contract in [WTF Solidity S07. Bad Randomness](https://github.com/AmazingAng/WTF-Solidity/tree/main/32_Faucet). We changed the condition of the `mint()` minting function: it can only be successfully minted when the block timestamp can be divided by 170:
+This example is modified from the contract in [WTF Solidity S07. Bad Randomness](https://github.com/AmazingAng/WTF-Solidity/tree/main/S07_BadRandomness). We changed the condition of the `mint()` minting function: it can only be successfully minted when the block timestamp can be divided by 170:
 
 ```solidity
 contract TimeManipulation is ERC721 {
@@ -108,8 +108,8 @@ contract TimeManipulationTest is Test {
 After installing Foundry, start a new project and install the openzeppelin library by entering the following command on the command line:
 
 ```shell
-forge init TimeMnipulation
-cd TimeMnipulation
+forge init TimeManipulation
+cd TimeManipulation
 forge install Openzeppelin/openzeppelin-contracts
 ```
 
