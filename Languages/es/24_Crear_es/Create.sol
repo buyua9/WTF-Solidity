@@ -3,8 +3,8 @@ pragma solidity ^0.8.34;
 
 contract Pair{
     address public factory; // Dirección del contrato Factory 
-    address public token0; // token1
-    address public token1; // token2
+    address public token0; // primer token
+    address public token1; // segundo token
 
     constructor() payable {
         factory = msg.sender;

@@ -66,8 +66,8 @@ Similar al [capítulo anterior](https://github.com/AmazingAng/WTF-Solidity/tree/
 ```solidity
 contract Pair{
     address public factory; // Dirección del contrato Factory
-    address public token0; // token1
-    address public token1; // token2
+    address public token0; // primer token
+    address public token1; // segundo token
 
     constructor() payable {
         factory = msg.sender;
@@ -113,7 +113,7 @@ El contrato `PairFactory2` tiene dos variables de estado. `getPair` es un mapa d
 ```solidity
     Pair pair = new Pair{salt: salt}(); 
 ```
-Es el código anterior el que utiliza `CREATE2` para crear un contrato, que es muy simple, y `salt` es el hash de `token1 y `token2`.
+Es el código anterior el que utiliza `CREATE2` para crear un contrato, que es muy simple, y `salt` es el hash de `token0` y `token1`.
 ```solidity
     bytes32 salt = keccak256(abi.encodePacked(token0, token1));
 ```
