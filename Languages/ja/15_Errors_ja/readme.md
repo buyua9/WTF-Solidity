@@ -88,7 +88,7 @@ assert(condition);
 
     ![15-1.png](./img/15-1_ja.png)
    
-2. `require`: `uint256`型の数値とゼロアドレスでないアドレスを入力し、`tranferOwner2()`関数を呼び出します。コンソールがエラーをスローしエラーメッセージ`"Transfer Not Owner"`というエラーメッセージを出力します。
+2. `require`: `uint256`型の数値とゼロアドレスでないアドレスを入力し、`transferOwner2()`関数を呼び出します。コンソールがエラーをスローしエラーメッセージ`"Transfer Not Owner"`というエラーメッセージを出力します。
 
     ![15-2.png](./img/15-2_ja.png)
    
